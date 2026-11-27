@@ -1,10 +1,10 @@
-# 🌙 Sleep Reflex Agent
+# 🌙 Sleep Score
 
 A dataset-based rule-based reflex agent that analyzes a user's sleeping pattern and provides an estimated Sleep Quality Score from 0 to 100.
 
 ## 📌 Project Overview
 
-The Sleep Reflex Agent uses a sleep health and lifestyle dataset to identify the relationship between sleep duration and sleep quality.
+The Sleep Score uses a sleep health and lifestyle dataset to identify the relationship between sleep duration and sleep quality.
 
 Based on the observed patterns in the dataset, the agent uses condition-action rules to evaluate a user's sleep duration.
 
